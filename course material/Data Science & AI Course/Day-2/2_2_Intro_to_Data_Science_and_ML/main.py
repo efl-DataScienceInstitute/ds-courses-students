@@ -15,7 +15,8 @@ import pandas as pd
 import os
 print(os.getcwd())
 
-df = pd.read_excel("default of credit card clients.xls", header=1)
+# df = pd.read_excel("default of credit card clients.xls", header=1)
+df = pd.read_csv('credit_default.csv')
 
 # Quick overview
 print(df.shape)          # (30000, 25)
